@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>排板時間說明</title>
+<style>
+  :root { --bg:#f5f7f9; --card:#fff; --ink:#17232e; --soft:#566676; --line:#d6dee6; --bar:#cfd8e1; --hit:#0f766e; --warn:#b45309; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif; line-height:1.7; padding:24px 16px 60px; }
+  main { max-width:920px; margin:0 auto; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:30px 0 8px; padding-bottom:4px; border-bottom:2px solid var(--line); }
+  p { margin:8px 0; }
+  .lead { color:var(--soft); font-size:14px; }
+  .box { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--hit); padding:10px 16px; margin:12px 0; }
+  .box ul { margin:4px 0 4px 20px; padding:0; }
+  .wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; background:var(--card); font-size:14px; min-width:720px; }
+  th, td { border:1px solid var(--line); padding:7px 9px; text-align:center; vertical-align:middle; }
+  th { background:#eaf0f5; font-weight:700; }
+  td.l { text-align:left; }
+  .track { position:relative; height:16px; background:var(--bar); min-width:180px; }
+  .track i { position:absolute; left:0; top:0; bottom:0; background:var(--hit); }
+  .cap { font-size:12px; color:var(--soft); text-align:left; margin-top:2px; }
+  .late { color:var(--warn); font-weight:700; }
+  .note { font-size:13px; color:var(--soft); }
+</style>
+<main>
+  <h1>排板時間說明</h1>
+  <p class="lead">用貴司提供過的 7 個檔案實測（新版、最精細）。2026 年 11 月 15 日整理。</p>
+
+  <div class="box">
+    <b>重點</b>
+    <ul>
+      <li>排板要多久，主要看<b>一張單有幾種料號要混在一起排</b>，不是看箱數多少。料號少的單幾秒就排完，再多跑也不會更好。</li>
+      <li>料號多的單，系統要試很多種「哪幾種料號放同一塊板」的組合。<b>最好的結果有時很早就出現，有時要到後段才出現</b>，事先沒辦法知道，所以無法保證「固定跑幾秒就一定是最好的」。</li>
+      <li>系統會一直找到它判斷沒有更好的排法為止，自己結束。排板中隨時可以按<b>「停止並使用目前最佳結果」</b>，拿當下已經找到最好的那一版。</li>
+    </ul>
+  </div>
+
+  <h2>各檔案實測</h2>
+  <p class="note">秒數是在我們的測試電腦上、只用一個處理器核心量的，用來互相比較；實際在瀏覽器裡會同時用多個核心，通常比較快，也會隨電腦不同而不同。深色＝找到最後結果的時間點，整條＝系統跑完的時間。</p>
+  <div class="wrap">
+  <table>
+    <tr><th>檔案</th><th>料號</th><th>箱數</th><th>結果</th><th>跑完</th><th>最後的結果在什麼時候找到</th></tr>
+    <tr><td class="l">9 月 22 日</td><td>4 種</td><td>1,229</td><td>19 板</td><td>2 秒</td>
+      <td><div class="track"><i style="width:50%"></i></div><div class="cap">第 1 秒</div></td></tr>
+    <tr><td class="l">Hammond</td><td>7 種</td><td>486</td><td>9 板</td><td>122 秒</td>
+      <td><div class="track"><i style="width:20%"></i></div><div class="cap">第 25 秒（跑完時間的 20%）</div></td></tr>
+    <tr><td class="l">9 月 28 日</td><td>15 種</td><td>424</td><td>7 板</td><td>146 秒</td>
+      <td><div class="track"><i style="width:75%"></i></div><div class="cap"><span class="late">第 110 秒（75%）</span>。第 47 秒時也是 7 板，但占地多 4%</div></td></tr>
+    <tr><td class="l">11 月 2 日 範本</td><td>21 種</td><td>509</td><td>7 板</td><td>240 秒</td>
+      <td><div class="track"><i style="width:17%"></i></div><div class="cap">第 40 秒（17%）</div></td></tr>
+    <tr><td class="l">10 月 2 日 範例</td><td>22 種</td><td>212</td><td>4 板</td><td>254 秒</td>
+      <td><div class="track"><i style="width:79%"></i></div><div class="cap"><span class="late">第 200 秒（79%）</span>。第 26 秒時是 5 板，最後才併成 4 板（占地少 7%）</div></td></tr>
+    <tr><td class="l">10 月 17 日</td><td>34 種</td><td>1,203</td><td>20 板</td><td>92 秒</td>
+      <td class="l note">這張單有棧板、外罩、木箱，系統一種包裝排完再排下一種，最後才有完整結果，無法分段量</td></tr>
+    <tr><td class="l">10 月 20 日</td><td>25 種</td><td>4,686</td><td>72 板</td><td>241 秒</td>
+      <td class="l note">同上（多種包裝）</td></tr>
+  </table>
+  </div>
+
+  <h2>從這些數字看到的</h2>
+  <ul>
+    <li><b>箱數多不等於慢。</b>9 月 22 日 1,229 箱只要 2 秒（只有 4 種料號，幾乎都是整板）；10 月 2 日只有 212 箱卻要最久（22 種料號、每種只有幾箱，要混裝）。</li>
+    <li><b>最好的結果出現的時間點不固定。</b>Hammond、11 月 2 日範本在前 20% 的時間就找到了，後面是在確認沒有更好的；9 月 28 日、10 月 2 日則是到 75%～79% 才找到，而且差別不小（占地少 4%～7%，10 月 2 日少一塊板）。</li>
+    <li><b>所以沒有辦法訂一個「跑到幾秒就停」的固定時間。</b>訂得短，像 10 月 2 日這種單就會少掉最後那次改善；訂得長，簡單的單也不會因此變慢，因為系統找不到更好的就會自己結束。</li>
+  </ul>
+
+  <h2>為什麼不把搜尋量調小來換時間</h2>
+  <p>我們把同一批單用三種搜尋量各排一次比較過：</p>
+  <ul>
+    <li>搜尋量降到原本的四分之一（以前的「標準」），整體時間只少約三成，不是少四分之三——因為大部分的單本來就會自己提早結束。</li>
+    <li>但貴司自己的檔案有 3 個會排得比較差：9 月 28 日占地多 4.5%、10 月 17 日多 1.7%、Hammond 多 3.2%。</li>
+  </ul>
+  <p>也就是省不了多少時間，卻會讓結果變差，所以新版只保留「最精細」一種。</p>
+
+  <h2>使用上的建議</h2>
+  <ul>
+    <li>料號少、幾乎都是整板的單：幾秒內完成，直接等它跑完。</li>
+    <li>料號多、要混裝的單：可以讓它跑完；趕時間時按「停止並使用目前最佳結果」，拿到的是當下最好的一版，檢核一樣會顯示每塊板有沒有通過。</li>
+    <li>畫面上「預估」會顯示上一次實際花的時間，同類型的單可以參考。</li>
+  </ul>
+</main>
+</html>

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>棧板智慧排板系統 v2.3 使用說明</title>
+<title>棧板智慧排板系統 v2.4 使用說明</title>
 <style>
 :root{--bg:#f6f7f9;--ink:#1c2733;--soft:#5b6b7a;--line:#d9e0e7;--card:#fff;--hi:#fff4d6}
 @media (prefers-color-scheme:dark){:root{--bg:#14191f;--ink:#e7edf3;--soft:#9fb0c0;--line:#2d3945;--card:#1b232c;--hi:#3a3316}}
@@ -9,17 +9,31 @@ main{max-width:820px;margin:0 auto}h1{font-size:22px;margin:0 0 4px}h2{font-size
 p,li{font-size:15px}.soft{color:var(--soft)}.box{background:var(--card);border:1px solid var(--line);padding:10px 14px;margin:10px 0}.hi{background:var(--hi)}
 code{background:var(--card);border:1px solid var(--line);padding:0 5px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
 </style></head><body><main>
-<h1>棧板智慧排板系統 v2.3 使用說明</h1>
-<p class="soft">2026-11-16 版。不用安裝、不用網路，把 <code>棧板排板系統_v2.3.html</code> 用瀏覽器打開就能用。</p>
+<h1>棧板智慧排板系統 v2.4 使用說明</h1>
+<p class="soft">2026-11-29 版。不用安裝、不用網路，把 <code>棧板排板系統_v2.4.html</code> 用瀏覽器打開就能用。</p>
 
 <h2>一、怎麼打開</h2>
 <ul>
-<li>對 <code>棧板排板系統_v2.3.html</code> 按兩下，或用滑鼠右鍵選「開啟方式」→ Chrome／Edge。</li>
+<li>對 <code>棧板排板系統_v2.4.html</code> 按兩下，或用滑鼠右鍵選「開啟方式」→ Chrome／Edge。</li>
 <li>如果是 360 瀏覽器，請用「極速模式」（不是「相容模式」），並開啟硬體加速，3D 立體圖才看得到。看不到 3D 時系統會自動改成俯視圖，其他功能不受影響。</li>
 <li>所有計算都在你的電腦上做，資料不會送到網路上。關掉分頁，沒有存檔的內容就沒了；要保留請下載 Excel。</li>
 </ul>
 
-<div class="box hi"><p><b>v2.3 更新內容（相對於 v2.2，依 11/02 回饋與 11/12 回信）</b></p>
+<div class="box hi"><p><b>v2.4 更新內容（相對於 v2.3，依 11/26 回饋）</b></p>
+<ul>
+<li><b>發票、箱單的列高（內容被切掉）</b>：原本我們在 Excel 裡設定了每一列的高度，在貴司電腦上被縮小，字被切掉。這一版改成不設定列高、由 Excel 開檔時自己決定；地址等較長的文字由系統先分成幾行。<b>請用這一版重新輸出一次，確認每一列都看得完整；如果還有被切的地方，請截圖並告訴我們螢幕的縮放比例（桌面按右鍵 → 顯示設定 → 縮放）與 Excel 版本。</b></li>
+<li><b>輸出改成兩個按鈕</b>：「輸出發票＋箱單（Excel）」與「輸出排板規劃（PDF）」。排板規劃（Skid Layout）從 Excel 分出來，直接產生 PDF（每頁兩塊板，頁首有客戶名稱、出貨日期、Invoice #）。發票與箱單仍是 Excel，請在 Excel 另存成 PDF。</li>
+<li><b>檔名</b>：改成「客戶名稱 (發票號碼)」，例如 <code>Bel (S20261124-01).xlsx</code>、<code>Bel (S20261124-01) Skid Layout.pdf</code>。</li>
+<li><b>Signal、Bel 的單據</b>：抬頭（公司名稱、地址、電話、INVOICE／PACKING LIST）用 Arial Black，其他用 Arial；發票不印 SOLD TO（箱單照舊）；「Country of Origin」「Wood Pallets are Fumigated」兩行改放在發票頁，箱單頁的 Notes 只寫箱數與棧板數。其他客戶（例如 Galaxy）的字型維持 Times New Roman。</li>
+<li><b>發票每一列之間加了很淡的分隔線</b>，列高也加大一些（所有客戶的發票）。</li>
+<li><b>Shipping Mark 菱形框</b>（Galaxy 這一類的單據）：「Shipping Mark:」下面是菱形框，裡面是客戶名稱，再下面是 C/NO 與 MADE IN。</li>
+<li><b>台灣版單價</b>：抬頭選 T 時，出貨明細沒有填台灣版單價就先用東莞版的單價，不再留空。</li>
+<li><b>畫面</b>：「東莞九新」改成「東莞玖欣」；出貨明細的料號欄加寬，看得到完整料號；容器欄收起來只顯示第一個字（金／平／外／木／小／大／散），點開下拉可以看到全名。</li>
+<li><b>在 Excel 裡就能檢查料號有沒有建檔</b>：新的 <code>排板範本.xlsx</code> 的「出貨明細」最右邊多了一欄「主檔檢查（自動）」。貼上出貨明細後，料號不在「機種主檔」的那一列會顯示「主檔沒有」，料號那一格也會變紅底，不用等匯入才知道。<b>要用這次附的新範本才有這個功能</b>（這一欄是公式，匯入時系統不會讀它）。</li>
+<li>排板的規則與排法這一版沒有改變。</li>
+</ul></div>
+
+<div class="box"><p><b>v2.3 更新內容（相對於 v2.2，依 11/02 回饋與 11/12 回信）</b></p>
 <ul>
 <li><b>頂部金字塔</b>：棧板類的板，最高那一層占整板 70% 以上就要做金字塔。系統先從最高那一層拿 1 箱<b>真的貨</b>放到最上面；這樣做會讓別的規則不過（例如邊條那一側變不平、總高超過）才改放 1 個空紙箱；空紙箱也放不上去（總高含金字塔不可超過上限）就換排法或把箱子移到別塊板。檢核清單「頂部金字塔」會寫最高那一層占幾成。10 箱以內的少量板、外罩、木箱不查這一條（少量板只有頂部整片全平時放 1 個空紙箱）。<b>代價</b>：我們的 55 張測試單，棧板多 7 塊（338 → 345）、總面積多約 1%。</li>
 <li><b>強制搬過去</b>：手動搬箱被拒絕時，提示訊息上多了「強制搬過去」與「不搬」兩個按鈕。強制時目標板原本的箱子位置不動，搬進來的箱子放在上面；超過重量、總高、高度比例的項目用<b>紅字</b>標出，請現場自行判斷。仍然不行的情況：不同客戶的貨、同一料號分屬兩個客戶、疊完會超過總高上限 2 倍（會寫出會疊到多高）。原本頂部有空紙箱的板，強制搬時會先把空紙箱拿掉（空紙箱上面不能放貨）。</li>
@@ -118,7 +132,7 @@ code{background:var(--card);border:1px solid var(--line);padding:0 5px}table{bor
 <li>按右上角藍色的 <b>「開始排板」</b>。料號少的單幾秒就好；料號多、要混裝的單（20 種以上）可能要幾分鐘，畫面會顯示進度與已經過的秒數。想先用目前最好的結果，按「停止並使用目前最佳結果」。各種單大約要多久請看「<a href="time.html">排板時間說明</a>」。</li>
 <li><b>看結果</b>：每塊棧板有立體圖（可用滑鼠拖曳轉動）、俯視圖、檢核清單。檢核清單每一條都有「通過／不通過」，不通過會寫出差多少。</li>
 <li><b>需要時手動搬箱</b>：把某料號的幾箱搬到別塊板（可以搬到不同容器的板：棧板、外罩、木箱；搬進去的箱子會改成那塊板的容器）。系統會把「原本那塊板的箱子＋搬來的箱子」整組重新排。只有毛重、尺寸（寬、深、總高）、高度比例超過上限才會搬不過去，並用白話說明卡在哪幾條（這時可以按提示上的「強制搬過去」，超過的項目會用紅字標出）；如果只是整齊規則（底層缺口、兩側平整等）排不出來，照樣搬過去，那塊板會用紅字標出哪幾條沒過，請現場自行判斷。</li>
-<li><b>輸出文件</b>：按「輸出文件」會產生 Invoice、Packing List、排板規劃（Excel）。排板規劃每塊板有前後兩張 3D 圖。價格請填在出貨明細的「單價」欄。Excel 打開後可以直接另存成 PDF。發票號碼開頭的英文字母可以填在客戶主檔的「Invoice Letter」欄，沒填就用預設（S 版 S，其他用客戶名稱第一個字母）。<b>範本欄位順序有更新，請用這次附的 <code>排板範本.xlsx</code>。</b></li>
+<li><b>輸出文件</b>：按「輸出發票＋箱單（Excel）」會產生 Invoice 與 Packing List；按「輸出排板規劃（PDF）」會產生 Skid Layout（每塊板有前後兩張 3D 圖）。檔名是「客戶名稱 (發票號碼)」。價格請填在出貨明細的「單價」欄。Excel 打開後可以直接另存成 PDF。發票號碼開頭的英文字母可以填在客戶主檔的「Invoice Letter」欄，沒填就用預設（S 版 S，其他用客戶名稱第一個字母）。<b>範本欄位順序有更新，請用這次附的 <code>排板範本.xlsx</code>。</b></li>
 </ol>
 
 <h2>二之一、搬不過去時怎麼看</h2>
@@ -181,5 +195,5 @@ code{background:var(--card);border:1px solid var(--line);padding:0 5px}table{bor
 <li>輸出的發票／箱單格式有沒有跟你們現在用的不一樣？</li></ol>
 <p>回報時請附上：<b>畫面截圖（含棧板編號）</b>＋<b>使用的 Excel 檔</b>，我們可以在同樣條件重現。</p></div>
 
-<p class="soft">版本 v2.3（2026-11-16）。畫面左上角「棧板智慧排板系統」旁邊有目前的版本與建置時間。</p>
+<p class="soft">版本 v2.4（2026-11-29）。畫面左上角「棧板智慧排板系統」旁邊有目前的版本與建置時間。</p>
 </main></body></html>
